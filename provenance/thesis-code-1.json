@@ -1,0 +1,74 @@
+[
+  {
+    "path": "archive/thesis_equal_envelope/fourth_order_engine.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/fourth_order_engine.py",
+    "source_blob": "35008eae5f3cb2240cb28f4d73b13235d6f2c0ce"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/gaussian_architectures.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/gaussian_architectures.py",
+    "source_blob": "f83cb0aedba34435276b543bd922024b80b0aecf"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/reoptimize_fourth_order.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/reoptimize_fourth_order.py",
+    "source_blob": "0c9391ec597aa5eecef3dfb44a7083de56f22b7e"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/high_photon_reoptimize.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/high_photon_reoptimize.py",
+    "source_blob": "ce8c38d424b21d0ce3391f3511d872f04aacb1f1"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/optical_loss_reoptimization.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/optical_loss_reoptimization.py",
+    "source_blob": "cf09fea20d0b55b324b0ec752d4c461194248c63"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/high_order_raman_convergence.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/high_order_raman_convergence.py",
+    "source_blob": "5d7ade85f6399aedf27e49abeadb8b5c24a25f7a"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/fock_space_check.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/fock_space_check.py",
+    "source_blob": "f297ecc5eeb3d9cb9b7be1c5bd07570886b46058"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/validate_fourth_order_fock.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/validate_fourth_order_fock.py",
+    "source_blob": "fb23259c3bb1a1a0d42641e24e7f559e19d6dfa9"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/classical_seed_fraction_scan.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/classical_seed_fraction_scan.py",
+    "source_blob": "1de265d6de7e0208f8d1bedd723f647c7aa83499"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/elementary_raman_pilot.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/elementary_raman_pilot.py",
+    "source_blob": "d1bbb5e5058c57fcae98b78e753a9cfa7a688dd7"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/bm_second_order_exploratory.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/bm_second_order_exploratory.py",
+    "source_blob": "a699749ceeb037eee8ce43a9f23b5e15d6c9fc09"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/test_original_six_gate_optimum.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/test_original_six_gate_optimum.py",
+    "source_blob": "f7a58f84f0a7f7796d5599102e545d8f7710bd9b"
+  }
+]
