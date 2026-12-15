@@ -1,0 +1,62 @@
+[
+  {
+    "path": "data/antiStokes_only_20dB_reference.csv",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/data/antiStokes_only_20dB_reference.csv",
+    "source_blob": "d023f762082f39bed08305a1d448488878667de7"
+  },
+  {
+    "path": "data/cap_grid_correct_recheck.csv",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/data/cap_grid_correct_recheck.csv",
+    "source_blob": "53f8bf9933c6ee57345d16e9cf73d805576ac2ee"
+  },
+  {
+    "path": "data/correct_fraction_recheck.csv",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/data/correct_fraction_recheck.csv",
+    "source_blob": "692baeb4963ef27a130400cd3ac2cc425e763b01"
+  },
+  {
+    "path": "data/integration_time_vs_loss_N10000_20dB.csv",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/data/integration_time_vs_loss_N10000_20dB.csv",
+    "source_blob": "e490936c111e71519c30a631437192ed596939a3"
+  },
+  {
+    "path": "data/integration_time_vs_loss_N100_20dB.csv",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/data/integration_time_vs_loss_N100_20dB.csv",
+    "source_blob": "a1448cf36f8d80296a2d713c2d5fcf01bffe308b"
+  },
+  {
+    "path": "data/loss_recheck.csv",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/data/loss_recheck.csv",
+    "source_blob": "1afb5da10338ae10159f6dde5ee70a31ba3b6c8d"
+  },
+  {
+    "path": "data/matched_gate20_BM40_2026_10_23.csv",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/data/matched_gate20_BM40_2026_10_23.csv",
+    "source_blob": "4a662c2db20262ea6b57496d454d368f8f6c1be0"
+  },
+  {
+    "path": "data/recheck_saved_candidates.csv",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/data/recheck_saved_candidates.csv",
+    "source_blob": "cf9c79382decc9534dbf5a2acca302568e80c7a9"
+  },
+  {
+    "path": "data/sequential_counts.csv",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/data/sequential_counts.csv",
+    "source_blob": "f25243c9829fe95716615ff65f834fb422921bf0"
+  },
+  {
+    "path": "data/squeezing_cap_heatmaps_2026_10_23.csv",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/data/squeezing_cap_heatmaps_2026_10_23.csv",
+    "source_blob": "e0998841681b3e5538926ac5cfcf35956887b0ac"
+  }
+]

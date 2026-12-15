@@ -1,0 +1,6 @@
+input,signal,variance_pair,R
+Unseeded coherent,2.85871424e-10,2.85871424e-10,1.69077327e-5
+Matched coherent,5.26240205e-7,0.118101305,1.53128729e-6
+Six-gate quantum,1.38132813e-5,0.163779700,3.41323996e-5
+Coherent mean search,1.49375814e-6,0.043470140,7.16448151e-6
+Unseeded quantum marginal,3.08891788e-9,3.08891825e-9,5.55780308e-5
