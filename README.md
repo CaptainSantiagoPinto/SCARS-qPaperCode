@@ -89,3 +89,7 @@ These are historical research scripts, not a certified replay of every archived 
 - The convergence snapshot was imported via a parsed CSV representation and has ordinary floating-point precision in its columns; regenerate the full 25-significant-digit output using the audit script.
 - All 77 source files imported from the paper and thesis were verified against their Git blob SHAs at import. The new repository structure and runner are integration work; the full optimization campaigns have not been rerun after migration.
 - The manuscript, supplement and their original repository remain separate and unchanged. No publication license has been selected; review authorship and licensing with coauthors before making this private repository public.
+
+## Coauthor merge: independent and archived gate-removal checks
+
+Run `python code/check_sequential_fourth_order.py` to verify all corrected fourth-order sequential mean coefficients in finite conserved sectors. Run `python code/weak_gate_ablation.py` to reproduce the archived-state weak anti-Stokes pair-gate controls; this writes `data/archived_weak_gate_ablation.csv`. The displacement-only refits keep all other squeezing settings fixed and report local candidates. The separate coauthor-supplied independent examples are documented in the revised manuscript supplement; full-precision inputs.json, orders.csv and original independent verification scripts are still needed to replay those calculations exactly.
