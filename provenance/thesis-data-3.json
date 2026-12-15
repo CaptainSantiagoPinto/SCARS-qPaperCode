@@ -1,0 +1,62 @@
+[
+  {
+    "path": "archive/thesis_equal_envelope/HIGH_PHOTON_SEED_COST_REPORT.md",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/HIGH_PHOTON_SEED_COST_REPORT.md",
+    "source_blob": "5c8c8aae54f8d11831db9f42ca390cac8f5a4ddd"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/MATCHED_16DB_RECHECK_2026_10_22.md",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/MATCHED_16DB_RECHECK_2026_10_22.md",
+    "source_blob": "8247708beea1df41ba33b38f641a241190262a87"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/MATCHED_20DB_REPORT_2026_10_22.md",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/MATCHED_20DB_REPORT_2026_10_22.md",
+    "source_blob": "859cdbb2f5403d6673f34b2db4d3b9bae6f995e7"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/N100_six_gate_reoptimization_check.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/N100_six_gate_reoptimization_check.csv",
+    "source_blob": "77c1a22ed018748ba96bc5354484d8fda1ac89d7"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/bm_integration_time_pilot.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/bm_integration_time_pilot.csv",
+    "source_blob": "1fa5dcfc6b50a9830d65f35463e6eafb27270162"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/bm_second_order_exploratory_pilot.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/bm_second_order_exploratory_pilot.csv",
+    "source_blob": "0e8600dd942d657b80ff13d999af384a25c72f23"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/elementary_raman_loss_analysis.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/elementary_raman_loss_analysis.csv",
+    "source_blob": "ba872c0d18885e4d8e231e927ed723e7464b9fb6"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/gaussian_temporal_overlap.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/gaussian_temporal_overlap.csv",
+    "source_blob": "33cd8206f6e83feb00474799e0cb303ad9eb3c9e"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/squeezing_cap_heatmaps_2026_10_23.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/squeezing_cap_heatmaps_2026_10_23.csv",
+    "source_blob": "f2913f972bcfd85d192285e1b9e06d5d4b787e6e"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/targeted_seed_fraction_scans.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/targeted_seed_fraction_scans.csv",
+    "source_blob": "e0b9089458910ddf5c024832857095cb6b4d51bc"
+  }
+]
