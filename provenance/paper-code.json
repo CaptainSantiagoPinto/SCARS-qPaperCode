@@ -1,0 +1,56 @@
+[
+  {
+    "path": "code/check_principal_high_order.py",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/code/check_principal_high_order.py",
+    "source_blob": "a5dedb235e17ef2d8421bf64173d35706fd61a90"
+  },
+  {
+    "path": "code/check_principal_states.py",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/code/check_principal_states.py",
+    "source_blob": "bbd28d04a58db9950216f1113af295e263ac2cd6"
+  },
+  {
+    "path": "code/check_sequential_pump_only.py",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/code/check_sequential_pump_only.py",
+    "source_blob": "3f79c0bbdd7393bd3668426bd36dd862b95bd525"
+  },
+  {
+    "path": "code/fourth_order_engine.py",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/code/fourth_order_engine.py",
+    "source_blob": "65a09a1a4e36a3534b08408a81bdc633138ac7a1"
+  },
+  {
+    "path": "code/gaussian_architectures.py",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/code/gaussian_architectures.py",
+    "source_blob": "bd8b64ed590241e9388b227f591891c42c794a54"
+  },
+  {
+    "path": "code/letter_plot.py",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/code/letter_plot.py",
+    "source_blob": "14acb15bab7f7033b106a525d0e9bcc611e8381e"
+  },
+  {
+    "path": "code/optimize_sequential_fixed_budget.py",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/code/optimize_sequential_fixed_budget.py",
+    "source_blob": "0fe9a845544bc515a662b8e924caa9e3e8966976"
+  },
+  {
+    "path": "code/plot_sequential.py",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/code/plot_sequential.py",
+    "source_blob": "08d6e0a0e06d4917e7532c35a7cee9387828e42f"
+  },
+  {
+    "path": "code/prepare_figures.py",
+    "source": "CaptainSantiagoPinto/SCARS-q-paper",
+    "source_path": "combined-paper/code/prepare_figures.py",
+    "source_blob": "1ab90ca00ab68555bac195e282f8113c2c723309"
+  }
+]
