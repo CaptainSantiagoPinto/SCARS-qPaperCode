@@ -1,0 +1,74 @@
+[
+  {
+    "path": "archive/thesis_equal_envelope/integration_time_vs_loss_20dB.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/integration_time_vs_loss_20dB.csv",
+    "source_blob": "a4262b842c4e0616f8d47ca770399b271220cac5"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/integration_time_vs_loss_N10000_20dB.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/integration_time_vs_loss_N10000_20dB.csv",
+    "source_blob": "c31cc222515fe18bd741506b779d2d2ef10e8229"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/integration_time_vs_loss_N100_20dB.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/integration_time_vs_loss_N100_20dB.csv",
+    "source_blob": "2c56b1c37d9d1106d24129bf40888e8490373266"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/matched_16dB_revalidated_2026_10_22.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/matched_16dB_revalidated_2026_10_22.csv",
+    "source_blob": "d23020ae6b798279e6d3f85ca5eeeb9bcd6b09de"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/matched_20dB_revalidated_2026_10_22.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/matched_20dB_revalidated_2026_10_22.csv",
+    "source_blob": "15b47572b5e96610e400574667a9b1bbc0f0bd1c"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/matched_gate20_BM40_2026_10_23.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/matched_gate20_BM40_2026_10_23.csv",
+    "source_blob": "1afcb1c5b39b418dfa86aabe74dced75e15d0be5"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/refined_loss_aware_optima.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/refined_loss_aware_optima.csv",
+    "source_blob": "485905e4cb52df58f2199d04e0e1c8466c5fb6ce"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/restricted_G_N_diagnostics.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/restricted_G_N_diagnostics.csv",
+    "source_blob": "a70f1e64b539c6991b2e69b99ae06c952c617376"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/restricted_G_N_summary.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/restricted_G_N_summary.csv",
+    "source_blob": "2fc8924db15c93f400703f94966e47f85a38b420"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/selected_seed_cost.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/selected_seed_cost.csv",
+    "source_blob": "d1fa5f1d96e8d098e6f5619724dfc9b3e59d7127"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/six_gate_loss_heatmap_20dB.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/six_gate_loss_heatmap_20dB.csv",
+    "source_blob": "5eb67886cd524ac02e3185a7591286001113a905"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/six_gate_loss_heatmap_per_gate20dB_plot_grid.csv",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/six_gate_loss_heatmap_per_gate20dB_plot_grid.csv",
+    "source_blob": "a59e8aeb7cd88d946f3278117ab0ef2a82c1fa34"
+  }
+]
