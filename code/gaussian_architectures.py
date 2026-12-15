@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Three-mode Gaussian architectures for microscopic Raman SNR calculations.
 
-Optical order (shown in thesis):
-  D S_p S_S S_pS S_SaS S_paS S_aS |0>
-Circuit preparation is evaluated right-to-left; squeezing before displacement.
+Equal-envelope state order (operators act right-to-left):
+  D S_aS S_paS S_SaS S_pS S_p S_S |000>
+Corresponding doubled Heisenberg matrix product:
+  T_aS T_paS T_SaS T_pS T_p T_S
+This is the order used by six_squeezer_state below.
 """
 import math
 import numpy as np
