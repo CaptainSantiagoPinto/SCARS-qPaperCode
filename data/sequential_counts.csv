@@ -4,5 +4,5 @@ Matched coherent,5.26240205e-7,0.118101305,1.53128729e-6
 Six-gate quantum,1.38132813e-5,0.163779700,3.41323996e-5
 Coherent mean search,1.49375814e-6,0.043470140,7.16448151e-6
 Unseeded quantum marginal,3.08891788e-9,3.08891825e-9,5.55780308e-5
-Fixed-budget coherent SNR candidate,2.35801e-9,2.35801e-9,4.85593e-5
-Fixed-budget Gaussian SNR candidate,6.78745e-8,1.62422e-7,1.68416e-4
+Fixed-budget coherent SNR candidate,2.358008590115721e-9,2.358008595629607e-9,4.855933056171424e-5
+Fixed-budget Gaussian SNR candidate,6.78745e-8,1.62422e-7,1.6841633662985068e-4
