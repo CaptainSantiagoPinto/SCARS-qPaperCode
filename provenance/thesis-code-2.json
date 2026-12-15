@@ -1,0 +1,74 @@
+[
+  {
+    "path": "archive/thesis_equal_envelope/plot_absolute_snr_20dB.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/plot_absolute_snr_20dB.py",
+    "source_blob": "1550a35ed2734c6806a8721e58adfe356c171d3c"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/plot_gate_vs_effective_20dB.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/plot_gate_vs_effective_20dB.py",
+    "source_blob": "6a310977abfe95abc9d8c1f1a7f732333037f889"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/plot_matched_20dB.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/plot_matched_20dB.py",
+    "source_blob": "7c061d0e158b138f524bc407eb9ab9451f89f06f"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/verify_matched_16dB_2026_10_22.py",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/verify_matched_16dB_2026_10_22.py",
+    "source_blob": "8b881125b73f81c0f8935838a9393c634d9b9704"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/README.md",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/README.md",
+    "source_blob": "2c1b3b190747b8c64ee6f14ab56c8a983b85f3bc"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/FOURTH_ORDER_README.md",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/FOURTH_ORDER_README.md",
+    "source_blob": "c7522552032296ee2abe8b17e7a78de8f6e078db"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/HEATMAP_2026_10_22_README.md",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/HEATMAP_2026_10_22_README.md",
+    "source_blob": "cb75a1834837016c0bdeb2e6fe6abccc987be6db"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/PERTURBATIVE_CONVERGENCE_REPORT.md",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/PERTURBATIVE_CONVERGENCE_REPORT.md",
+    "source_blob": "777c7c8ed2023b5229316296994b9111db061772"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/OPTICAL_LOSS_REFINEMENT_REPORT.md",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/OPTICAL_LOSS_REFINEMENT_REPORT.md",
+    "source_blob": "1421e6e983ced51e3952b60a288c13ff9273e973"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/ABSOLUTE_SNR_20DB_METHODS.md",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/ABSOLUTE_SNR_20DB_METHODS.md",
+    "source_blob": "c919edeeb9bcc1c37205cc1ecfd0addcedea668a"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/N100_ARCHIVED_OPTIMUM_RECOVERY.md",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/N100_ARCHIVED_OPTIMUM_RECOVERY.md",
+    "source_blob": "a7d7dc38702a5f48a7e77a876794fee1d0ea5cb6"
+  },
+  {
+    "path": "archive/thesis_equal_envelope/N100_REOPTIMIZATION_NOTE.md",
+    "source": "CaptainSantiagoPinto/Thesis",
+    "source_path": "studies/elementary_raman_equal_pulses_2026_10_21/N100_REOPTIMIZATION_NOTE.md",
+    "source_blob": "e68f0f0172cb218bb2c324b8c719f92b76553df0"
+  }
+]
